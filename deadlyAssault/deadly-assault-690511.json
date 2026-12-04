@@ -1,0 +1,307 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "start_time": {
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "hour": 4,
+      "minute": 0,
+      "second": 0
+    },
+    "end_time": {
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "hour": 3,
+      "minute": 59,
+      "second": 59
+    },
+    "rank_percent": 639,
+    "list": [
+      {
+        "score": 28496,
+        "star": 3,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 3,
+          "hour": 19,
+          "minute": 1,
+          "second": 29
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/8ce906dc7748addf4cdc4179b45d8b3a.png",
+            "name": "Newborn Chain - ???",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e5b2a2424712c1d0cbeb11d4cecf69e.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/750362c147c3b3306f49eb23773ec559.png",
+            "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 7.5%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 35%</color>.\\n· When an Agent triggers a critical hit, Laceration DMG <color=#2BAD00>increases by 10%</color> for 5s. Repeated triggers reset the duration.",
+            "name": "Temper"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1601,
+            "level": 60,
+            "element_type": 201,
+            "avatar_profession": 7,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1601.png",
+            "sub_element_type": 5
+          },
+          {
+            "id": 1661,
+            "level": 60,
+            "element_type": 205,
+            "avatar_profession": 5,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1661.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1621,
+            "level": 60,
+            "element_type": 204,
+            "avatar_profession": 2,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1621.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54024,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e64bac652a9ca9e4f813b2921050ce45.png"
+        }
+      },
+      {
+        "score": 35556,
+        "star": 3,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 3,
+          "hour": 19,
+          "minute": 29,
+          "second": 3
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/c3bd8c99c7c53faddba7d3a8d26a0128.png",
+            "name": "Phaethon of the Scorched Horizon",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e5b2a2424712c1d0cbeb11d4cecf69e.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/cb680d2f78d79c68f9bdb3c768fb1ea0.png",
+            "desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' ATK <color=#2BAD00>increases by 15%</color>, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 30%</color>.\\n· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FFFFFF>Disorder</color> DMG <color=#2BAD00>increases by 35%</color>, and their <color=#FFFFFF>Abloom</color> DMG <color=#2BAD00>increases by 20%</color>.",
+            "name": "Encircle"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1091,
+            "level": 60,
+            "element_type": 202,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 2,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1091.png",
+            "sub_element_type": 1
+          },
+          {
+            "id": 1511,
+            "level": 60,
+            "element_type": 205,
+            "avatar_profession": 2,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1511.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1411,
+            "level": 60,
+            "element_type": 200,
+            "avatar_profession": 4,
+            "rarity": "S",
+            "rank": 1,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1411.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54016,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42b3ea56299e3e5075970bbacbabe9ba.png"
+        }
+      },
+      {
+        "score": 45729,
+        "star": 3,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 3,
+          "hour": 19,
+          "minute": 7,
+          "second": 44
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/d3600c1d9a1f024e15975376f515dbbe.png",
+            "name": "Etheric Other - Truvia",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e5b2a2424712c1d0cbeb11d4cecf69e.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/cb680d2f78d79c68f9bdb3c768fb1ea0.png",
+            "desc": "· Agent <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire Anomaly Buildup Rate</color> <color=#2BAD00>increases by 10%</color>.\\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration.",
+            "name": "Blazing Oblivion"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1581,
+            "level": 60,
+            "element_type": 300,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 2,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1581.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1171,
+            "level": 60,
+            "element_type": 201,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1171.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1561,
+            "level": 60,
+            "element_type": 204,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1561.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54022,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/228d5ca8d35c2a04ddd6f1164f1cb982.png"
+        }
+      }
+    ],
+    "has_data": true,
+    "nick_name": "Whitefallen",
+    "avatar_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/60b450d6e61a189ae8a5cbff08d3b0e3.png",
+    "total_score": 109781,
+    "total_star": 9,
+    "zone_id": 690511,
+    "total_max_score": 195000,
+    "room_max_score": 65000,
+    "has_hard": true,
+    "hard_list": [
+      {
+        "score": 14016,
+        "star": 1,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 3,
+          "hour": 19,
+          "minute": 17,
+          "second": 37
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/bd83409da19d298924ef7fd811463d50.png",
+            "name": "Integrated - Kusarikku",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e5b2a2424712c1d0cbeb11d4cecf69e.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/750362c147c3b3306f49eb23773ec559.png",
+            "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 7.5%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 35%</color>.\\n· When an Agent triggers a critical hit, Laceration DMG <color=#2BAD00>increases by 10%</color> for 5s. Repeated triggers reset the duration.",
+            "name": "Temper"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1601,
+            "level": 60,
+            "element_type": 201,
+            "avatar_profession": 7,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1601.png",
+            "sub_element_type": 5
+          },
+          {
+            "id": 1571,
+            "level": 60,
+            "element_type": 201,
+            "avatar_profession": 2,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1571.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1661,
+            "level": 60,
+            "element_type": 205,
+            "avatar_profession": 5,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1661.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54024,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e64bac652a9ca9e4f813b2921050ce45.png"
+        }
+      }
+    ],
+    "hard_rank_percent": 5904
+  },
+  "metadata": {
+    "exportDate": "2026-12-04T10:12:22.115Z",
+    "uid": "1500598195",
+    "type": "deadly_assault",
+    "automated": true
+  }
+}
