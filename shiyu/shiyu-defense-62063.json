@@ -1,0 +1,40 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "hadal_ver": "v2",
+    "hadal_info_v2": {
+      "zone_id": 62063,
+      "hadal_begin_time": {
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "hour": 4,
+        "minute": 0,
+        "second": 0
+      },
+      "hadal_end_time": {
+        "year": 2026,
+        "month": 12,
+        "day": 25,
+        "hour": 3,
+        "minute": 59,
+        "second": 59
+      },
+      "pass_fifth_floor": false,
+      "brief": null,
+      "fitfh_layer_detail": null,
+      "fourth_layer_detail": null,
+      "begin_time": "1796958000",
+      "end_time": "1798167599"
+    },
+    "nick_name": "Whitefallen",
+    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/60b450d6e61a189ae8a5cbff08d3b0e3.png"
+  },
+  "metadata": {
+    "exportDate": "2026-12-11T10:06:53.764Z",
+    "uid": "1500598195",
+    "type": "shiyu_defense",
+    "automated": true
+  }
+}

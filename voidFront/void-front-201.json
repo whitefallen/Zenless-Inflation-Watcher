@@ -12,7 +12,7 @@
         "ending_record_name": "Ending 2: Truth Buried in the Void",
         "ending_record_bg_pic": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/1fd4ee9d58e9f886d047cac2aa63d8e4.png",
         "total_score": 449932,
-        "rank_percent": 114,
+        "rank_percent": 115,
         "max_score": 481000,
         "left_ts": 0,
         "ending_record_id": 5,
@@ -710,7 +710,7 @@
     }
   },
   "metadata": {
-    "exportDate": "2026-12-04T10:12:22.115Z",
+    "exportDate": "2026-12-11T10:06:53.764Z",
     "uid": "1500598195",
     "type": "void_front",
     "automated": true
