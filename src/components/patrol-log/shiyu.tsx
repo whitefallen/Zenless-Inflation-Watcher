@@ -31,12 +31,12 @@ export function ShiyuView({ data, onAgent, initialPeriodId, onPeriodChange }: { 
   const [filterChar, setFilterChar] = useState<number | null>(null);
   const [layerModal, setLayerModal] = useState<LayerExt | null>(null);
   const chartH = useChartH(220, 160);
-  const period = periods[activeIdx] as ShiyuPeriod & { brief: ShiyuPeriod['brief'] & { max_score?: number; cur_period_zone_layer_count?: number } };
+  const period = periods[activeIdx] as (ShiyuPeriod & { brief: (ShiyuPeriod['brief'] & { max_score?: number; cur_period_zone_layer_count?: number }) });
 
   const trendData = periods.map(p => ({
     label: '#' + String(p.zone_id).slice(-3),
-    score: p.brief?.score || 0,
-    rank: (p.brief?.rank_percent || 0) / 100,
+    score: p.brief?.score ?? 0,
+    rank: (p.brief?.rank_percent ?? 0) / 100,
   }));
 
   const layers = (period?.layers || []) as LayerExt[];
@@ -66,9 +66,9 @@ export function ShiyuView({ data, onAgent, initialPeriodId, onPeriodChange }: { 
             v2 schema. The fifth floor is the maker.
           </div>
           <div className="rg-5">
-            <Stat large label="Cycle Score" value={fmtNum(period?.brief?.score)} sub={period?.brief?.max_score ? `/ ${fmtNum(period.brief.max_score)} cap` : undefined} accent />
-            <Stat label="Rating" value={period?.brief?.rating || '—'} sub={period?.pass5 ? '5F CLEARED' : '5F LOCKED'} />
-            <Stat label="Server Rank" value={`Top ${((period?.brief?.rank_percent || 0) / 100).toFixed(2)}%`} sub="of ranked servers" />
+            <Stat large label="Cycle Score" value={period?.brief?.score != null ? fmtNum(period.brief.score) : 'NOT RECORDED'} sub={period?.brief?.max_score ? `/ ${fmtNum(period.brief.max_score)} cap` : 'No score has been recorded'} accent />
+            <Stat label="Rating" value={period?.brief?.rating || '—'} sub={period?.pass5 ? '5F CLEARED' : (period?.brief ? '5F LOCKED' : 'NOT YET SCORED')} />
+            <Stat label="Server Rank" value={period?.brief?.rank_percent != null ? `Top ${((period.brief.rank_percent || 0) / 100).toFixed(2)}%` : 'NOT RECORDED'} sub={period?.brief ? 'of ranked servers' : 'awaiting record'} />
             <Stat label="Floors Logged" value={String(period?.brief?.cur_period_zone_layer_count ?? layers.length)} sub="of 5 critical" />
             <Stat label="Best Floor" value={fmtNum(bestLayer?.score)} sub={bestLayer ? `Layer …${String(bestLayer.layer_id).slice(-2)}` : '—'} />
           </div>
@@ -105,7 +105,9 @@ export function ShiyuView({ data, onAgent, initialPeriodId, onPeriodChange }: { 
             id: p.zone_id,
             label: fmtTsShort(p.begin),
             score: p.brief?.score,
-            delta: i > 0 ? (p.brief?.score || 0) - (periods[i - 1].brief?.score || 0) : null,
+            delta: i > 0 && p.brief?.score != null && periods[i - 1].brief?.score != null
+              ? p.brief.score - (periods[i - 1].brief?.score ?? 0)
+              : null,
           }))}
           active={activeIdx}
           onPick={i => { setActiveIdx(i); onPeriodChange?.(periods[i].zone_id); }}
@@ -220,16 +222,19 @@ export function ShiyuView({ data, onAgent, initialPeriodId, onPeriodChange }: { 
 
         <SectionDiv num="06">Server Inflation Index</SectionDiv>
         <InflationIndexPanel
-          headline={period?.brief?.max_score ? `${((period.brief.score / period.brief.max_score) * 100).toFixed(1)}%` : '—'}
+          headline={period?.brief?.score != null && period.brief.max_score ? `${((period.brief.score / period.brief.max_score) * 100).toFixed(1)}%` : '—'}
           headlineLabel="of cycle ceiling reached"
-          narrative={<>
-            Cycle <span className="tabular" style={{ color: 'var(--tape)' }}>#{period?.zone_id}</span>:
-            scored <span className="tabular" style={{ color: 'var(--tape)' }}>{fmtNum(period?.brief?.score)}</span> on the Hadal Blacksite.
-            Top <span style={{ color: 'var(--tape)' }}>{((period?.brief?.rank_percent || 0) / 100).toFixed(2)}%</span> of servers. Floor-five clear
-            {period?.pass5
+          narrative={period?.brief ? <>
+            Cycle <span className="tabular" style={{ color: 'var(--tape)' }}>#{period.zone_id}</span>:
+            scored <span className="tabular" style={{ color: 'var(--tape)' }}>{fmtNum(period.brief.score)}</span> on the Hadal Blacksite.
+            Top <span style={{ color: 'var(--tape)' }}>{((period.brief.rank_percent || 0) / 100).toFixed(2)}%</span> of servers. Floor-five clear
+            {period.pass5
               ? <> <span style={{ color: 'var(--tape)' }}>confirmed</span> — patrol logged.</>
               : <> <span style={{ color: 'var(--hot)' }}>pending</span> — recon needed.</>
             }
+          </> : <>
+            Cycle <span className="tabular" style={{ color: 'var(--tape)' }}>#{period?.zone_id}</span>:
+            <span style={{ color: 'var(--hot)' }}> no score has been recorded yet</span>. This cycle may still be in progress.
           </>}
         />
       </div>

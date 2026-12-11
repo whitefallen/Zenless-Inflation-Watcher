@@ -2,7 +2,8 @@ name: Automated ZZZ Data Fetch
 
 on:
   schedule:
-    - cron: "0 20 * * 4"
+    # Thursday at 20:00 UTC (weekly reset day)
+    - cron: "0 20 * * 3"
   workflow_dispatch:
   push:
     branches: [main]

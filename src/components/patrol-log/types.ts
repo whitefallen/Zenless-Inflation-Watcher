@@ -16,6 +16,8 @@ export interface ShiyuBrief {
   score: number;
   rating: string;
   rank_percent: number;
+  max_score?: number;
+  cur_period_zone_layer_count?: number;
 }
 
 export interface ShiyuLayer {
@@ -32,7 +34,7 @@ export interface ShiyuPeriod {
   begin: TimeStamp;
   end: TimeStamp;
   pass5: boolean;
-  brief: ShiyuBrief;
+  brief: ShiyuBrief | null;
   layers: ShiyuLayer[];
 }
 

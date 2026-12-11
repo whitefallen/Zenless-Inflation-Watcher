@@ -9,8 +9,11 @@ export function Dashboard({ data, onNav }: { data: ZZZData; onNav: (v: string) =
   const daLatest = data.deadlyAssault[data.deadlyAssault.length - 1];
   const vf = data.voidFront[data.voidFront.length - 1];
 
+  const shiyuBrief = shiyuLatest?.brief;
+  const shiyuPrevBrief = shiyuPrev?.brief;
+
   const charCount: Record<number, AvatarInfo & { count: number }> = {};
-  data.shiyu.forEach(p => p.layers.forEach(L => L.avatars.forEach(a => {
+  data.shiyu.forEach(p => (p.layers || []).forEach(L => (L.avatars || []).forEach(a => {
     charCount[a.id] = charCount[a.id] || { ...a, count: 0 };
     charCount[a.id].count++;
   })));
@@ -20,9 +23,13 @@ export function Dashboard({ data, onNav }: { data: ZZZData; onNav: (v: string) =
   })));
   const topChars = Object.values(charCount).sort((a, b) => b.count - a.count);
 
-  const shiyuDelta = shiyuLatest && shiyuPrev ? shiyuLatest.brief.score - shiyuPrev.brief.score : 0;
+  const shiyuDelta = shiyuBrief?.score != null && shiyuPrevBrief?.score != null
+    ? shiyuBrief.score - shiyuPrevBrief.score
+    : null;
   const daPrev = data.deadlyAssault[data.deadlyAssault.length - 2];
   const daDelta = daLatest && daPrev ? daLatest.total_score - daPrev.total_score : null;
+
+  const shiyuNotRecorded = shiyuLatest && !shiyuBrief;
 
   return (
     <div className="fade-up">
@@ -43,7 +50,7 @@ export function Dashboard({ data, onNav }: { data: ZZZData; onNav: (v: string) =
             your meta drift, and the server inch its standards higher every fortnight.
           </div>
           <div className="rg-3">
-            <Stat label="Latest Hadal Score" value={fmtNum(shiyuLatest?.brief?.score)} sub={`${shiyuLatest?.brief?.rating} · Top ${((shiyuLatest?.brief?.rank_percent || 0) / 100).toFixed(2)}%`} accent />
+            <Stat label="Latest Hadal Score" value={shiyuBrief?.score != null ? fmtNum(shiyuBrief.score) : 'NOT RECORDED'} sub={shiyuBrief ? `${shiyuBrief.rating} · Top ${((shiyuBrief.rank_percent || 0) / 100).toFixed(2)}%` : 'No score has been recorded for this cycle'} accent />
             <Stat label="Deadly Assault" value={fmtNum(daLatest?.total_score)} sub={`Top ${((daLatest?.rank_percent || 0) / 100).toFixed(2)}% · ${daLatest?.total_star}★`} />
             <Stat label="Void Front Run" value={fmtNum(vf?.total_score)} sub={`${vf?.boss?.name || '—'} · ${vf?.main?.score_ratio ?? '—'}× ratio`} />
           </div>
@@ -52,8 +59,10 @@ export function Dashboard({ data, onNav }: { data: ZZZData; onNav: (v: string) =
 
       <Marquee items={[
         '◤ INFLATION WATCH ACTIVE',
-        `${shiyuDelta >= 0 ? '+' : ''}${fmtNum(shiyuDelta)} vs LAST CYCLE`,
-        `${shiyuLatest?.brief?.rating} CLEARED ON FRONTIER ${shiyuLatest?.zone_id}`,
+        `${shiyuDelta == null ? 'NO SCORED DELTA' : `${shiyuDelta >= 0 ? '+' : ''}${fmtNum(shiyuDelta)} vs LAST CYCLE`}`,
+        shiyuBrief
+          ? `${shiyuBrief.rating} CLEARED ON FRONTIER ${shiyuLatest?.zone_id}`
+          : `NOT RECORDED · FRONTIER ${shiyuLatest?.zone_id ?? '—'}`,
         'SERVER MEDIAN: ESCALATING',
         topChars[0] ? `AGENT ${topChars[0].id} · MOST DEPLOYED` : 'AGENT DOSSIER ACTIVE',
         '◢ STAY SHARP, PROXY',
@@ -64,11 +73,11 @@ export function Dashboard({ data, onNav }: { data: ZZZData; onNav: (v: string) =
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 16 }} className="panel-grid">
           <ModuleCard num="01" tag="HADAL" title="Shiyu Defense"
             sub="Score-based, 5-floor blacksite gauntlet. v2 schema."
-            stat={fmtNum(shiyuLatest?.brief?.score)} statLabel="LATEST SCORE"
-            rating={shiyuLatest?.brief?.rating}
-            rank={shiyuLatest ? `Top ${((shiyuLatest.brief.rank_percent || 0) / 100).toFixed(2)}%` : undefined}
+            stat={shiyuBrief?.score != null ? fmtNum(shiyuBrief.score) : 'NOT RECORDED'} statLabel="LATEST SCORE"
+            rating={shiyuBrief?.rating}
+            rank={shiyuBrief ? `Top ${((shiyuBrief.rank_percent || 0) / 100).toFixed(2)}%` : undefined}
             delta={shiyuDelta}
-            sticker={shiyuLatest?.pass5 ? '5F CLEAR' : '5F INCOMPLETE'}
+            sticker={shiyuLatest?.pass5 ? '5F CLEAR' : (shiyuNotRecorded ? 'NOT YET SCORED' : '5F INCOMPLETE')}
             onClick={() => onNav('shiyu')} />
           <ModuleCard num="02" tag="VOID" title="Void Front"
             sub="Long-form ending-driven boss expedition."
@@ -232,17 +241,19 @@ function InflationSummary({ data, onNav }: { data: ZZZData; onNav: (v: string) =
   const vfMain = (vf as unknown as Record<string, unknown>)?.main as Record<string, unknown> | undefined;
 
   const vfPrev = data.voidFront[data.voidFront.length - 2];
-  const shiyuDelta = shiyuPrev ? shiyu.brief.score - shiyuPrev.brief.score : null;
+  const shiyuDelta = shiyu?.brief?.score != null && shiyuPrev?.brief?.score != null
+    ? shiyu.brief.score - shiyuPrev.brief.score
+    : null;
   const daDelta = daPrev ? da.total_score - daPrev.total_score : null;
   const vfDelta = vfPrev ? vf.total_score - vfPrev.total_score : null;
 
   const cards = [
     {
       tag: 'HADAL', color: 'var(--tape)', route: 'shiyu',
-      headline: (() => { const b = shiyu?.brief as (typeof shiyu.brief & { max_score?: number }) | undefined; return b?.max_score ? `${((b.score / b.max_score) * 100).toFixed(1)}%` : '—'; })(),
-      label: 'of ceiling reached',
-      detail: `${shiyu?.brief?.rating ?? '—'} · Top ${((shiyu?.brief?.rank_percent || 0) / 100).toFixed(2)}%`,
-      note: shiyu?.pass5 ? 'Floor-five confirmed.' : 'Floor-five pending.',
+      headline: (() => { const b = shiyu?.brief; return b?.score != null && b.max_score ? `${((b.score / b.max_score) * 100).toFixed(1)}%` : '—'; })(),
+      label: shiyu?.brief ? 'of ceiling reached' : 'score not yet recorded',
+      detail: shiyu?.brief ? `${shiyu.brief.rating ?? '—'} · Top ${((shiyu.brief.rank_percent || 0) / 100).toFixed(2)}%` : 'NOT RECORDED',
+      note: shiyu?.brief ? (shiyu.pass5 ? 'Floor-five confirmed.' : 'Floor-five pending.') : 'This cycle has no score yet.',
       delta: shiyuDelta,
     },
     {
