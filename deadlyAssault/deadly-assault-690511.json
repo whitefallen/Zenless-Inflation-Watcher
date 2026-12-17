@@ -18,19 +18,19 @@
       "minute": 59,
       "second": 59
     },
-    "rank_percent": 350,
+    "rank_percent": 241,
     "list": [
       {
-        "score": 41127,
+        "score": 41157,
         "star": 3,
         "total_star": 3,
         "challenge_time": {
           "year": 2026,
           "month": 12,
-          "day": 9,
-          "hour": 21,
-          "minute": 19,
-          "second": 47
+          "day": 13,
+          "hour": 14,
+          "minute": 5,
+          "second": 2
         },
         "boss": [
           {
@@ -87,16 +87,16 @@
         }
       },
       {
-        "score": 34456,
+        "score": 43044,
         "star": 3,
         "total_star": 3,
         "challenge_time": {
           "year": 2026,
           "month": 12,
-          "day": 9,
-          "hour": 21,
-          "minute": 51,
-          "second": 18
+          "day": 13,
+          "hour": 13,
+          "minute": 35,
+          "second": 59
         },
         "boss": [
           {
@@ -115,23 +115,23 @@
         ],
         "avatar_list": [
           {
-            "id": 1091,
+            "id": 1541,
             "level": 60,
             "element_type": 202,
             "avatar_profession": 3,
             "rarity": "S",
-            "rank": 2,
-            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1091.png",
-            "sub_element_type": 1
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1541.png",
+            "sub_element_type": 0
           },
           {
-            "id": 1511,
+            "id": 1331,
             "level": 60,
             "element_type": 205,
-            "avatar_profession": 2,
+            "avatar_profession": 3,
             "rarity": "S",
             "rank": 0,
-            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1511.png",
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1331_3113311.png",
             "sub_element_type": 0
           },
           {
@@ -146,23 +146,23 @@
           }
         ],
         "buddy": {
-          "id": 54015,
+          "id": 54016,
           "rarity": "S",
           "level": 60,
-          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/57a7903ec8ab96510ee4ebfec96aefa0.png"
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42b3ea56299e3e5075970bbacbabe9ba.png"
         }
       },
       {
-        "score": 47786,
+        "score": 47366,
         "star": 3,
         "total_star": 3,
         "challenge_time": {
           "year": 2026,
           "month": 12,
-          "day": 9,
-          "hour": 21,
-          "minute": 41,
-          "second": 50
+          "day": 13,
+          "hour": 14,
+          "minute": 17,
+          "second": 42
         },
         "boss": [
           {
@@ -222,7 +222,7 @@
     "has_data": true,
     "nick_name": "Whitefallen",
     "avatar_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/60b450d6e61a189ae8a5cbff08d3b0e3.png",
-    "total_score": 123369,
+    "total_score": 131567,
     "total_star": 9,
     "zone_id": 690511,
     "total_max_score": 195000,
@@ -230,16 +230,16 @@
     "has_hard": true,
     "hard_list": [
       {
-        "score": 16399,
+        "score": 16743,
         "star": 1,
         "total_star": 3,
         "challenge_time": {
           "year": 2026,
           "month": 12,
-          "day": 10,
-          "hour": 19,
-          "minute": 22,
-          "second": 2
+          "day": 13,
+          "hour": 15,
+          "minute": 1,
+          "second": 29
         },
         "boss": [
           {
@@ -296,10 +296,10 @@
         }
       }
     ],
-    "hard_rank_percent": 4578
+    "hard_rank_percent": 4455
   },
   "metadata": {
-    "exportDate": "2026-12-11T10:06:53.764Z",
+    "exportDate": "2026-12-17T01:17:14.919Z",
     "uid": "1500598195",
     "type": "deadly_assault",
     "automated": true
