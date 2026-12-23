@@ -1,0 +1,307 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "start_time": {
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "hour": 4,
+      "minute": 0,
+      "second": 0
+    },
+    "end_time": {
+      "year": 2027,
+      "month": 1,
+      "day": 1,
+      "hour": 3,
+      "minute": 59,
+      "second": 59
+    },
+    "rank_percent": 466,
+    "list": [
+      {
+        "score": 46487,
+        "star": 3,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 18,
+          "hour": 18,
+          "minute": 49,
+          "second": 8
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/8ce906dc7748addf4cdc4179b45d8b3a.png",
+            "name": "Newborn Chain",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e5b2a2424712c1d0cbeb11d4cecf69e.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/750362c147c3b3306f49eb23773ec559.png",
+            "desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s.",
+            "name": "Pierce"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1601,
+            "level": 60,
+            "element_type": 201,
+            "avatar_profession": 7,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1601.png",
+            "sub_element_type": 5
+          },
+          {
+            "id": 1621,
+            "level": 60,
+            "element_type": 204,
+            "avatar_profession": 2,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1621.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1661,
+            "level": 60,
+            "element_type": 205,
+            "avatar_profession": 5,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1661.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54024,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e64bac652a9ca9e4f813b2921050ce45.png"
+        }
+      },
+      {
+        "score": 41038,
+        "star": 3,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 18,
+          "hour": 18,
+          "minute": 12,
+          "second": 35
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/48ff9e22f754db01cb9c722b380dc362.png",
+            "name": "Ye Shiyuan the Thrall",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/04507ea0290bf357107bd7a64576fe8f.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/8138b90b5404bbffaec3b086f3a4c3c2.png",
+            "desc": "· Daze dealt to enemies by <color=#FFFFFF>Stun</color> specialty Agents <color=#2BAD00>increases by 15%</color>.\\n· After an Agent uses <color=#FFFFFF>Ultimate</color>, their DMG dealt <color=#2BAD00>increases by 30%</color> and their CRIT DMG <color=#2BAD00>increases by 40%</color> for 30s. Repeated triggers reset the duration.",
+            "name": "Ruinveil"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1371,
+            "level": 60,
+            "element_type": 205,
+            "avatar_profession": 6,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1371.png",
+            "sub_element_type": 2
+          },
+          {
+            "id": 1481,
+            "level": 60,
+            "element_type": 200,
+            "avatar_profession": 2,
+            "rarity": "S",
+            "rank": 1,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1481.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1451,
+            "level": 60,
+            "element_type": 205,
+            "avatar_profession": 4,
+            "rarity": "S",
+            "rank": 1,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1451.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54017,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3d2e4655df29bba96aded66eaddcbb94.png"
+        }
+      },
+      {
+        "score": 58643,
+        "star": 3,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 18,
+          "hour": 18,
+          "minute": 40,
+          "second": 15
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/07d3ff08b96e5db84c1206181091b00c.png",
+            "name": "Girtablullu",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e5b2a2424712c1d0cbeb11d4cecf69e.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/cb680d2f78d79c68f9bdb3c768fb1ea0.png",
+            "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's ATK <color=#2BAD00>increases by 10%/20%</color> respectively.\\n· When an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad restores <color=#2BAD00>10 Energy</color>. This effect can trigger once every 15s.",
+            "name": "Reverse Surge"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1581,
+            "level": 60,
+            "element_type": 300,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 2,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1581.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1261,
+            "level": 60,
+            "element_type": 200,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 2,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1261.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1561,
+            "level": 60,
+            "element_type": 204,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1561.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54023,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/556324d706783e10e4c2910ddd3a6446.png"
+        }
+      }
+    ],
+    "has_data": true,
+    "nick_name": "Whitefallen",
+    "avatar_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/60b450d6e61a189ae8a5cbff08d3b0e3.png",
+    "total_score": 146168,
+    "total_star": 9,
+    "zone_id": 690521,
+    "total_max_score": 195000,
+    "room_max_score": 65000,
+    "has_hard": true,
+    "hard_list": [
+      {
+        "score": 20854,
+        "star": 2,
+        "total_star": 3,
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 23,
+          "hour": 19,
+          "minute": 46,
+          "second": 11
+        },
+        "boss": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e57baddcca6e3d4d71af90d28cfdddba.png",
+            "name": "Integrated - Stagnant Aberrant",
+            "race_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e5b2a2424712c1d0cbeb11d4cecf69e.png",
+            "bg_icon": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/boss_bg/boss_bg_4.png"
+          }
+        ],
+        "buffer": [
+          {
+            "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/cb680d2f78d79c68f9bdb3c768fb1ea0.png",
+            "desc": "· When 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents are in the squad, the whole squad's ATK <color=#2BAD00>increases by 10%/20%</color> respectively.\\n· When an Agent inflicts <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the whole squad restores <color=#2BAD00>10 Energy</color>. This effect can trigger once every 15s.",
+            "name": "Reverse Surge"
+          }
+        ],
+        "avatar_list": [
+          {
+            "id": 1581,
+            "level": 60,
+            "element_type": 300,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 2,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1581.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1171,
+            "level": 60,
+            "element_type": 201,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1171.png",
+            "sub_element_type": 0
+          },
+          {
+            "id": 1561,
+            "level": 60,
+            "element_type": 204,
+            "avatar_profession": 3,
+            "rarity": "S",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1561.png",
+            "sub_element_type": 0
+          }
+        ],
+        "buddy": {
+          "id": 54023,
+          "rarity": "S",
+          "level": 60,
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/556324d706783e10e4c2910ddd3a6446.png"
+        }
+      }
+    ],
+    "hard_rank_percent": 3099
+  },
+  "metadata": {
+    "exportDate": "2026-12-23T23:57:41.224Z",
+    "uid": "1500598195",
+    "type": "deadly_assault",
+    "automated": true
+  }
+}
