@@ -12,7 +12,7 @@
         "ending_record_name": "Ending 2: Truth Buried in the Void",
         "ending_record_bg_pic": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/1fd4ee9d58e9f886d047cac2aa63d8e4.png",
         "total_score": 449932,
-        "rank_percent": 115,
+        "rank_percent": 116,
         "max_score": 481000,
         "left_ts": 0,
         "ending_record_id": 5,
@@ -457,7 +457,7 @@
                   "avatar_profession": 3,
                   "rarity": "S",
                   "rank": 0,
-                  "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1261_3112611.png",
+                  "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1261.png",
                   "sub_element_type": 0
                 },
                 {
@@ -710,7 +710,7 @@
     }
   },
   "metadata": {
-    "exportDate": "2026-12-17T01:17:14.919Z",
+    "exportDate": "2026-12-23T23:57:41.224Z",
     "uid": "1500598195",
     "type": "void_front",
     "automated": true

@@ -25,7 +25,7 @@
       "brief": {
         "cur_period_zone_layer_count": 5,
         "score": 131787,
-        "rank_percent": 342,
+        "rank_percent": 337,
         "rating": "S+",
         "max_score": 150000
       },
@@ -326,7 +326,7 @@
     "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/60b450d6e61a189ae8a5cbff08d3b0e3.png"
   },
   "metadata": {
-    "exportDate": "2026-12-17T01:17:14.919Z",
+    "exportDate": "2026-12-23T23:57:41.224Z",
     "uid": "1500598195",
     "type": "shiyu_defense",
     "automated": true
