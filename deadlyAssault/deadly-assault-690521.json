@@ -18,7 +18,7 @@
       "minute": 59,
       "second": 59
     },
-    "rank_percent": 466,
+    "rank_percent": 391,
     "list": [
       {
         "score": 46487,
@@ -87,16 +87,16 @@
         }
       },
       {
-        "score": 41038,
+        "score": 42446,
         "star": 3,
         "total_star": 3,
         "challenge_time": {
           "year": 2026,
           "month": 12,
-          "day": 18,
-          "hour": 18,
-          "minute": 12,
-          "second": 35
+          "day": 24,
+          "hour": 21,
+          "minute": 54,
+          "second": 21
         },
         "boss": [
           {
@@ -115,14 +115,14 @@
         ],
         "avatar_list": [
           {
-            "id": 1371,
+            "id": 1431,
             "level": 60,
-            "element_type": 205,
-            "avatar_profession": 6,
+            "element_type": 200,
+            "avatar_profession": 1,
             "rarity": "S",
             "rank": 0,
-            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1371.png",
-            "sub_element_type": 2
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1431.png",
+            "sub_element_type": 4
           },
           {
             "id": 1481,
@@ -135,34 +135,34 @@
             "sub_element_type": 0
           },
           {
-            "id": 1451,
+            "id": 1491,
             "level": 60,
-            "element_type": 205,
+            "element_type": 200,
             "avatar_profession": 4,
             "rarity": "S",
-            "rank": 1,
-            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1451.png",
+            "rank": 0,
+            "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1491.png",
             "sub_element_type": 0
           }
         ],
         "buddy": {
-          "id": 54017,
+          "id": 54020,
           "rarity": "S",
           "level": 60,
-          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3d2e4655df29bba96aded66eaddcbb94.png"
+          "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/5aec0014061bd96d286f0738f35aff3d.png"
         }
       },
       {
-        "score": 58643,
+        "score": 59254,
         "star": 3,
         "total_star": 3,
         "challenge_time": {
           "year": 2026,
           "month": 12,
-          "day": 18,
-          "hour": 18,
-          "minute": 40,
-          "second": 15
+          "day": 24,
+          "hour": 21,
+          "minute": 49,
+          "second": 18
         },
         "boss": [
           {
@@ -222,7 +222,7 @@
     "has_data": true,
     "nick_name": "Whitefallen",
     "avatar_icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/60b450d6e61a189ae8a5cbff08d3b0e3.png",
-    "total_score": 146168,
+    "total_score": 148187,
     "total_star": 9,
     "zone_id": 690521,
     "total_max_score": 195000,
@@ -296,10 +296,10 @@
         }
       }
     ],
-    "hard_rank_percent": 3099
+    "hard_rank_percent": 3051
   },
   "metadata": {
-    "exportDate": "2026-12-23T23:57:41.224Z",
+    "exportDate": "2026-12-31T00:50:46.335Z",
     "uid": "1500598195",
     "type": "deadly_assault",
     "automated": true
