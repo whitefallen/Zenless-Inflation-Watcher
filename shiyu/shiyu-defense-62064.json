@@ -1,0 +1,334 @@
+{
+  "retcode": 0,
+  "message": "OK",
+  "data": {
+    "hadal_ver": "v2",
+    "hadal_info_v2": {
+      "zone_id": 62064,
+      "hadal_begin_time": {
+        "year": 2026,
+        "month": 12,
+        "day": 25,
+        "hour": 4,
+        "minute": 0,
+        "second": 0
+      },
+      "hadal_end_time": {
+        "year": 2027,
+        "month": 1,
+        "day": 8,
+        "hour": 3,
+        "minute": 59,
+        "second": 59
+      },
+      "pass_fifth_floor": true,
+      "brief": {
+        "cur_period_zone_layer_count": 5,
+        "score": 126115,
+        "rank_percent": 432,
+        "rating": "S+",
+        "max_score": 150000
+      },
+      "fitfh_layer_detail": {
+        "layer_challenge_info_list": [
+          {
+            "layer_id": 62064051,
+            "rating": "S",
+            "buffer": {
+              "title": "Thunder Smite Chaos",
+              "text": "· <color=#FFFFFF>Anomaly</color> specialty Agents' ATK increases by 15%.\\n· When an Agent inflicts an enemy with <color=#2EB6FF>Electric Attribute Anomaly</color>, the whole squad's <color=#FFFFFF>Disorder</color> DMG increases by 40% and their Anomaly Proficiency increases by 40 for 15s. Repeated triggers reset the duration."
+            },
+            "score": 46243,
+            "avatar_list": [
+              {
+                "id": 1581,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 300,
+                "avatar_profession": 3,
+                "rank": 2,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1581.png",
+                "sub_element_type": 0
+              },
+              {
+                "id": 1261,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 200,
+                "avatar_profession": 3,
+                "rank": 2,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1261.png",
+                "sub_element_type": 0
+              },
+              {
+                "id": 1561,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 204,
+                "avatar_profession": 3,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1561.png",
+                "sub_element_type": 0
+              }
+            ],
+            "buddy": {
+              "id": 54023,
+              "rarity": "S",
+              "level": 60,
+              "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/556324d706783e10e4c2910ddd3a6446.png"
+            },
+            "monster_pic": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/fe83040817ca9d6fb60d245a174a85bf.png",
+            "max_score": 50000,
+            "challenge_time": {
+              "year": 2026,
+              "month": 12,
+              "day": 25,
+              "hour": 12,
+              "minute": 18,
+              "second": 2
+            }
+          },
+          {
+            "layer_id": 62064052,
+            "rating": "S",
+            "buffer": {
+              "title": "Fiery Purgatory",
+              "text": "· Agent <color=#FF5521>Fire DMG</color> increases by 30%.\\n· After an <color=#FFFFFF>Armorer</color> specialty Agent uses <color=#FFFFFF>EX Special Attack</color>, their DEF increases by 10%, Sharp DMG increases by 20%, and Daze dealt by the whole squad increases by 20% for 15s. Repeated triggers reset the duration."
+            },
+            "score": 38176,
+            "avatar_list": [
+              {
+                "id": 1601,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 201,
+                "avatar_profession": 7,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1601.png",
+                "sub_element_type": 5
+              },
+              {
+                "id": 1571,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 201,
+                "avatar_profession": 2,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1571.png",
+                "sub_element_type": 0
+              },
+              {
+                "id": 1661,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 205,
+                "avatar_profession": 5,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1661.png",
+                "sub_element_type": 0
+              }
+            ],
+            "buddy": {
+              "id": 54024,
+              "rarity": "S",
+              "level": 60,
+              "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e64bac652a9ca9e4f813b2921050ce45.png"
+            },
+            "monster_pic": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/1db4c72951bb81f27d9d45ddbfa8ffe5.png",
+            "max_score": 50000,
+            "challenge_time": {
+              "year": 2026,
+              "month": 12,
+              "day": 25,
+              "hour": 11,
+              "minute": 56,
+              "second": 32
+            }
+          },
+          {
+            "layer_id": 62064053,
+            "rating": "S",
+            "buffer": {
+              "title": "Extinction and Rebirth",
+              "text": "· Agent Max HP increases by 15%, and Sheer DMG increases by 30%.\\n· After a <color=#FFFFFF>Rupture</color> specialty Agent uses <color=#FFFFFF>Ultimate</color>, CRIT DMG increases by 30% for 20s. Repeated triggers reset the duration."
+            },
+            "score": 41696,
+            "avatar_list": [
+              {
+                "id": 1371,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 205,
+                "avatar_profession": 6,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1371.png",
+                "sub_element_type": 2
+              },
+              {
+                "id": 1481,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 200,
+                "avatar_profession": 2,
+                "rank": 1,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1481.png",
+                "sub_element_type": 0
+              },
+              {
+                "id": 1451,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 205,
+                "avatar_profession": 4,
+                "rank": 1,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1451.png",
+                "sub_element_type": 0
+              }
+            ],
+            "buddy": {
+              "id": 54017,
+              "rarity": "S",
+              "level": 60,
+              "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3d2e4655df29bba96aded66eaddcbb94.png"
+            },
+            "monster_pic": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/4e621a3d376e9737e51bec70b2aedbe0.png",
+            "max_score": 50000,
+            "challenge_time": {
+              "year": 2026,
+              "month": 12,
+              "day": 25,
+              "hour": 12,
+              "minute": 5,
+              "second": 1
+            }
+          }
+        ]
+      },
+      "fourth_layer_detail": {
+        "buffer": {
+          "title": "Fiery Purgatory",
+          "text": "· Agent <color=#FF5521>Fire DMG</color> increases by 30%.\\n· After an <color=#FFFFFF>Armorer</color> specialty Agent uses <color=#FFFFFF>EX Special Attack</color>, their DEF increases by 10%, Sharp DMG increases by 20%, and Daze dealt by the whole squad increases by 20% for 15s. Repeated triggers reset the duration."
+        },
+        "challenge_time": {
+          "year": 2026,
+          "month": 12,
+          "day": 25,
+          "hour": 11,
+          "minute": 47,
+          "second": 52
+        },
+        "rating": "S",
+        "layer_challenge_info_list": [
+          {
+            "layer_id": 62064041,
+            "avatar_list": [
+              {
+                "id": 1171,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 201,
+                "avatar_profession": 3,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1171.png",
+                "sub_element_type": 0
+              },
+              {
+                "id": 1561,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 204,
+                "avatar_profession": 3,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1561.png",
+                "sub_element_type": 0
+              },
+              {
+                "id": 1331,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 205,
+                "avatar_profession": 3,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1331_3113311.png",
+                "sub_element_type": 0
+              }
+            ],
+            "buddy": {
+              "id": 54016,
+              "rarity": "S",
+              "level": 60,
+              "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42b3ea56299e3e5075970bbacbabe9ba.png"
+            },
+            "challenge_time": {
+              "year": 2026,
+              "month": 12,
+              "day": 25,
+              "hour": 11,
+              "minute": 47,
+              "second": 52
+            }
+          },
+          {
+            "layer_id": 62064042,
+            "avatar_list": [
+              {
+                "id": 1601,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 201,
+                "avatar_profession": 7,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1601.png",
+                "sub_element_type": 5
+              },
+              {
+                "id": 1571,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 201,
+                "avatar_profession": 2,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1571.png",
+                "sub_element_type": 0
+              },
+              {
+                "id": 1661,
+                "level": 60,
+                "rarity": "S",
+                "element_type": 205,
+                "avatar_profession": 5,
+                "rank": 0,
+                "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1661.png",
+                "sub_element_type": 0
+              }
+            ],
+            "buddy": {
+              "id": 54024,
+              "rarity": "S",
+              "level": 60,
+              "bangboo_rectangle_url": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e64bac652a9ca9e4f813b2921050ce45.png"
+            },
+            "challenge_time": {
+              "year": 2026,
+              "month": 12,
+              "day": 25,
+              "hour": 11,
+              "minute": 47,
+              "second": 52
+            }
+          }
+        ]
+      },
+      "begin_time": "1798167600",
+      "end_time": "1799377199"
+    },
+    "nick_name": "Whitefallen",
+    "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/60b450d6e61a189ae8a5cbff08d3b0e3.png"
+  },
+  "metadata": {
+    "exportDate": "2026-12-31T00:50:46.335Z",
+    "uid": "1500598195",
+    "type": "shiyu_defense",
+    "automated": true
+  }
+}

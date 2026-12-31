@@ -11,8 +11,8 @@
         "has_ending_record": true,
         "ending_record_name": "Ending 2: Truth Buried in the Void",
         "ending_record_bg_pic": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/1fd4ee9d58e9f886d047cac2aa63d8e4.png",
-        "total_score": 449932,
-        "rank_percent": 116,
+        "total_score": 465034,
+        "rank_percent": 75,
         "max_score": 481000,
         "left_ts": 0,
         "ending_record_id": 5,
@@ -37,16 +37,16 @@
           "battle_id": 2010402,
           "node_id": 20104,
           "name": "LAST NODE",
-          "score": 157289,
+          "score": 166034,
           "star": "S",
           "score_ratio": "2.8",
           "challenge_time": {
             "year": 2026,
-            "month": 5,
-            "day": 12,
-            "hour": 10,
-            "minute": 39,
-            "second": 50
+            "month": 12,
+            "day": 24,
+            "hour": 15,
+            "minute": 41,
+            "second": 12
           },
           "buffer": {
             "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/f08a217bee78cbb10cce9f0b52953c83.png",
@@ -71,7 +71,7 @@
               "element_type": 200,
               "avatar_profession": 2,
               "rarity": "S",
-              "rank": 0,
+              "rank": 1,
               "role_square_url": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1481.png",
               "sub_element_type": 0
             },
@@ -499,16 +499,16 @@
           "battle_id": 2010101,
           "node_id": 20101,
           "name": "BATTLE 01",
-          "score": 143143,
+          "score": 149500,
           "star": "S",
           "score_ratio": "2.3",
           "challenge_time": {
             "year": 2026,
-            "month": 8,
+            "month": 12,
             "day": 24,
-            "hour": 6,
-            "minute": 38,
-            "second": 1
+            "hour": 15,
+            "minute": 36,
+            "second": 17
           },
           "buffer": {
             "icon": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/a5af77beae7da2320294e440bd1ab859.png",
@@ -710,7 +710,7 @@
     }
   },
   "metadata": {
-    "exportDate": "2026-12-23T23:57:41.224Z",
+    "exportDate": "2026-12-31T00:50:46.335Z",
     "uid": "1500598195",
     "type": "void_front",
     "automated": true
